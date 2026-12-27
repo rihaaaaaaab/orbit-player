@@ -1,0 +1,576 @@
+/* The accent color. MainView overrides these two values when the user picks a theme. */
+.root {
+    -orbit-accent: #8b6cff;
+    -orbit-accent-soft: rgba(139, 108, 255, 0.55);
+}
+
+/* ---------- Sliders (progress and volume) ---------- */
+.slider .track {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-background-radius: 3;
+    -fx-pref-height: 4;
+}
+
+.slider .thumb {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-padding: 5;
+}
+
+.slider:focused .thumb {
+    -fx-background-color: white;
+    -fx-effect: none;
+}
+
+/* ---------- Library panel (search + playlists) ---------- */
+.library-panel {
+    -fx-background-color: rgba(10, 8, 30, 0.65);
+    -fx-background-radius: 18;
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+    -fx-border-radius: 18;
+}
+
+.library-panel .button,
+.library-panel .toggle-button {
+    -fx-background-color: rgba(255, 255, 255, 0.14);
+    -fx-text-fill: white;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+}
+
+.library-panel .button:hover,
+.library-panel .toggle-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.24);
+}
+
+.library-panel .toggle-button:selected {
+    -fx-background-color: -orbit-accent-soft;
+}
+
+.library-panel .text-field {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.45);
+    -fx-background-radius: 12;
+}
+
+.library-panel .combo-box {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-background-radius: 12;
+}
+
+.library-panel .combo-box .arrow {
+    -fx-background-color: white;
+}
+
+.library-panel .combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: transparent;
+}
+
+.library-panel .list-view {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.library-panel .list-view .placeholder .label {
+    -fx-text-fill: rgba(255, 255, 255, 0.4);
+}
+
+.library-panel .list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-padding: 9 6 9 6;
+}
+
+.library-panel .list-view .list-cell:filled:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.10);
+}
+
+.library-panel .list-view .list-cell:filled:selected {
+    -fx-background-color: -orbit-accent-soft;
+}
+
+/* The drop-down list of the combo box opens in its own popup window. */
+.combo-box-popup .list-view {
+    -fx-background-color: #1b1740;
+}
+
+.combo-box-popup .list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+}
+
+.combo-box-popup .list-view .list-cell:filled:hover {
+    -fx-background-color: -orbit-accent-soft;
+}
+
+/* ---------- Plain lyrics (scrollable, transparent) ---------- */
+.lyrics-scroll {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.lyrics-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* ---------- Small toggle buttons of the mini-player (shuffle, repeat) ---------- */
+.mini-toggle {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255, 255, 255, 0.55);
+    -fx-font-size: 11px;
+    -fx-cursor: hand;
+    -fx-padding: 4 9 4 9;
+    -fx-background-radius: 10;
+}
+
+.mini-toggle:hover {
+    -fx-text-fill: white;
+}
+
+.mini-toggle:selected {
+    -fx-text-fill: white;
+    -fx-background-color: -orbit-accent-soft;
+}
+
+/* ---------- Login screen and profile card (same glass look as the library panel) ---------- */
+.glass-card {
+    -fx-background-color: rgba(10, 8, 30, 0.8);
+    -fx-background-radius: 18;
+    -fx-border-color: rgba(255, 255, 255, 0.15);
+    -fx-border-radius: 18;
+}
+
+.glass-card .button,
+.glass-card .toggle-button {
+    -fx-background-color: rgba(255, 255, 255, 0.14);
+    -fx-text-fill: white;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+}
+
+.glass-card .button:hover,
+.glass-card .toggle-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.24);
+}
+
+.glass-card .toggle-button:selected {
+    -fx-background-color: -orbit-accent-soft;
+}
+
+.glass-card .text-field,
+.glass-card .password-field {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.45);
+    -fx-background-radius: 12;
+}
+
+.glass-card .list-view {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-control-inner-background: transparent;
+    -fx-background-radius: 12;
+}
+
+.glass-card .list-view .placeholder .label {
+    -fx-text-fill: rgba(255, 255, 255, 0.4);
+}
+
+.glass-card .list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+}
+
+.glass-card .list-view .list-cell:filled:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.10);
+}
+
+.glass-card .list-view .list-cell:filled:selected {
+    -fx-background-color: -orbit-accent-soft;
+}
+
+/* =====================================================================
+   Spotify-like login and profile
+   ===================================================================== */
+
+/* ---------- Login ---------- */
+.auth-card {
+    -fx-background-color: #121212;
+    -fx-background-radius: 14;
+}
+
+.auth-title {
+    -fx-text-fill: white;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-padding: 4 0 8 0;
+}
+
+.auth-field {
+    -fx-background-color: #121212;
+    -fx-background-radius: 6;
+    -fx-border-color: #7c7c7c;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.4);
+    -fx-padding: 11 12 11 12;
+    -fx-font-size: 14px;
+}
+
+.auth-field:hover {
+    -fx-border-color: white;
+}
+
+.auth-field:focused {
+    -fx-border-color: white;
+    -fx-border-width: 2;
+    -fx-padding: 10 11 10 11;
+}
+
+.auth-button {
+    -fx-background-color: -orbit-accent;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 500;
+    -fx-padding: 12 0 12 0;
+    -fx-cursor: hand;
+}
+
+.auth-button:hover {
+    -fx-background-color: derive(-orbit-accent, 25%);
+}
+
+.auth-button:disabled {
+    -fx-opacity: 0.6;
+}
+
+.auth-link {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-underline: true;
+    -fx-padding: 0;
+    -fx-border-color: transparent;
+}
+
+.auth-link:visited {
+    -fx-text-fill: white;
+}
+
+.auth-error {
+    -fx-background-color: #e22134;
+    -fx-background-radius: 6;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-padding: 10 12 10 12;
+}
+
+.auth-info {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-background-radius: 6;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-padding: 10 12 10 12;
+}
+
+/* ---------- Profile page ---------- */
+.profile-page {
+    -fx-background-color: #121212;
+    -fx-background-radius: 40;
+}
+
+.profile-scroll {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.profile-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.profile-scroll .scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.profile-scroll .scroll-bar .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-background-radius: 6;
+}
+
+.profile-scroll .scroll-bar .track,
+.profile-scroll .scroll-bar .increment-button,
+.profile-scroll .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.profile-name {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.profile-section {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.profile-back {
+    -fx-background-color: rgba(0, 0, 0, 0.45);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-background-radius: 500;
+    -fx-cursor: hand;
+    -fx-padding: 4 12 4 12;
+}
+
+.profile-back:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.7);
+}
+
+.profile-toast {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 500;
+    -fx-padding: 9 20 9 20;
+}
+
+.profile-menu {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255, 255, 255, 0.7);
+    -fx-font-size: 20px;
+    -fx-cursor: hand;
+    -fx-padding: 0 4 0 4;
+}
+
+.profile-menu .label {
+    -fx-text-fill: rgba(255, 255, 255, 0.8);
+    -fx-font-size: 22px;
+}
+
+.profile-menu:hover .label,
+.profile-menu:showing .label {
+    -fx-text-fill: white;
+}
+
+.profile-menu .arrow-button {
+    -fx-padding: 0;
+    -fx-pref-width: 0;
+}
+
+.profile-menu .arrow {
+    -fx-padding: 0;
+    -fx-shape: "";
+}
+
+.profile-card {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+    -fx-background-radius: 10;
+    -fx-padding: 12;
+    -fx-cursor: hand;
+}
+
+.profile-card:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+}
+
+.follow-circle {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-background-radius: 500;
+    -fx-border-color: rgba(255, 255, 255, 0.35);
+    -fx-border-radius: 500;
+    -fx-border-style: dashed;
+}
+
+.song-row {
+    -fx-padding: 8 12 8 12;
+    -fx-background-radius: 6;
+}
+
+.song-row:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.10);
+}
+
+.pill-outline {
+    -fx-background-color: transparent;
+    -fx-border-color: rgba(255, 255, 255, 0.6);
+    -fx-border-radius: 500;
+    -fx-background-radius: 500;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 4 14 4 14;
+    -fx-cursor: hand;
+}
+
+.pill-outline:hover {
+    -fx-border-color: white;
+}
+
+/* ---------- Heart and "+" buttons in song rows ---------- */
+.row-icon,
+.heart-on {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255, 255, 255, 0.6);
+    -fx-font-size: 16px;
+    -fx-padding: 0 5 0 5;
+    -fx-cursor: hand;
+}
+
+.row-icon:hover {
+    -fx-text-fill: white;
+}
+
+.heart-on {
+    -fx-text-fill: derive(-orbit-accent, 25%);
+}
+
+/* ".library-panel .button" is more specific than ".row-icon", so these repeat the colors. */
+.library-panel .row-icon,
+.library-panel .heart-on {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255, 255, 255, 0.6);
+}
+
+.library-panel .row-icon:hover,
+.library-panel .heart-on:hover {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+}
+
+.library-panel .heart-on {
+    -fx-text-fill: derive(-orbit-accent, 25%);
+}
+
+.library-panel .heart-on:hover {
+    -fx-text-fill: derive(-orbit-accent, 55%);
+}
+
+/* ---------- Menus (the "+" menu and the "..." menu) ---------- */
+.context-menu {
+    -fx-background-color: #282828;
+    -fx-background-radius: 6;
+    -fx-padding: 4;
+}
+
+.context-menu .menu-item {
+    -fx-padding: 8 14 8 14;
+    -fx-background-radius: 4;
+}
+
+.context-menu .menu-item .label {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+}
+
+.context-menu .menu-item:focused {
+    -fx-background-color: rgba(255, 255, 255, 0.14);
+}
+
+.context-menu .menu-item:disabled .label {
+    -fx-text-fill: rgba(255, 255, 255, 0.4);
+}
+
+/* ---------- Dark dialogs ---------- */
+.dark-dialog {
+    -fx-background-color: #282828;
+}
+
+.dark-dialog .header-panel {
+    -fx-background-color: #282828;
+}
+
+.dark-dialog .header-panel .label,
+.dark-dialog .content.label,
+.dark-dialog .label {
+    -fx-text-fill: white;
+}
+
+.dark-dialog .text-field {
+    -fx-background-color: #121212;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+}
+
+.dark-dialog .button {
+    -fx-background-color: rgba(255, 255, 255, 0.14);
+    -fx-text-fill: white;
+    -fx-background-radius: 500;
+    -fx-padding: 6 18 6 18;
+    -fx-cursor: hand;
+}
+
+.dark-dialog .button:default {
+    -fx-background-color: -orbit-accent;
+    -fx-font-weight: bold;
+}
+
+/* ---------- Filter chips (Songs / Artists / Albums) ---------- */
+.library-panel .chip {
+    -fx-background-color: rgba(255, 255, 255, 0.10);
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+    -fx-background-radius: 500;
+    -fx-padding: 3 12 3 12;
+    -fx-cursor: hand;
+}
+
+.library-panel .chip:selected {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+}
+
+/* ---------- Visualizer style button (top left) and profile header ---------- */
+.style-button {
+    -fx-text-fill: rgba(255, 255, 255, 0.85);
+    -fx-font-size: 12px;
+    -fx-background-color: rgba(255, 255, 255, 0.10);
+    -fx-background-radius: 500;
+    -fx-padding: 5 14 5 14;
+    -fx-cursor: hand;
+}
+
+.style-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.20);
+}
+
+.profile-header {
+    -fx-background-color: linear-gradient(to bottom, derive(-orbit-accent, -25%), derive(-orbit-accent, -72%));
+}
+
+/* ---------- Statistics ---------- */
+.stat-tile {
+    -fx-background-color: rgba(255, 255, 255, 0.07);
+    -fx-background-radius: 10;
+    -fx-padding: 12 22 12 22;
+    -fx-min-width: 130;
+}
+
+.stat-bar {
+    -fx-background-color: -orbit-accent;
+    -fx-background-radius: 500;
+}
+
+/* ---------- Edit profile window ---------- */
+.avatar-edit-hint {
+    -fx-background-color: rgba(0, 0, 0, 0.55);
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 500;
+    -fx-padding: 5 12 5 12;
+    -fx-opacity: 0;
+}
+
+StackPane:hover > .avatar-edit-hint {
+    -fx-opacity: 1;
+}
